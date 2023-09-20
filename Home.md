@@ -43,7 +43,7 @@
 |perlfoundation.net|?|N|TPRF
 |perlfoundation.org|Y|Y|TPRF
 |perlfoundation.us|?|N|TPRF
-|perlide.org|?|Y|Olof?
+|perlide.org|?|Y|Olaf?
 |perlmonks.com|Y|Y|?
 |perlmonks.net|Y|Y|?
 |perlmonks.org|Y|Y|?
