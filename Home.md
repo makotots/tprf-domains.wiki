@@ -1,5 +1,5 @@
-|Domain|Needed?|Hosts website?|Contact|
-|------|-------|--------------|-------|
+|Domain|Needed?|Hosts website?|Contact|Comment|
+|------|-------|--------------|-------|-------|
 |aticpan.org|?|N|?
 |cpancover.com|?|Y|pjcj
 |cpantesters.com|?|?|?
