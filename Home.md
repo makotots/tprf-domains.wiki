@@ -1,6 +1,6 @@
 |Domain|Needed?|Hosts website?|Contact|Comment|
 |------|-------|--------------|-------|-------|
-|aticpan.org|?|Y https://st.aticpan.org|?
+|aticpan.org|Y|Y https://st.aticpan.org|oalders
 |cpancover.com|?|Y|pjcj
 |cpantesters.com|?|?|?
 |cpantesters.net|?|?|?
@@ -10,7 +10,7 @@
 |frozenperl.net|N|N|autarch
 |frozenperl.org|N|N|autarch
 |mcpan.org|?|redirect|?
-|metacpan.org|Y|Y|Olaf?
+|metacpan.org|Y|Y|oalders
 |p5h.org|?|Y|?
 |parrotcode.org|?|Y|?
 |perl-foundation.com|?|redirect|TPRF
@@ -26,7 +26,7 @@
 |perl6.us|?|N|?
 |perl7.io|?|N|?
 |perl7.us|?|N|?
-|perladvent.org|Y|Y|?
+|perladvent.org|Y|Y|oalders
 |perlandrakufoundation.com|?|N|TPRF
 |perlandrakufoundation.info|?|N|TPRF
 |perlandrakufoundation.net|?|N|TPRF
@@ -43,7 +43,7 @@
 |perlfoundation.net|?|N|TPRF
 |perlfoundation.org|Y|Y|TPRF
 |perlfoundation.us|?|N|TPRF
-|perlide.org|?|Y|Olaf?
+|perlide.org|Y|Y|oalders
 |perlmonks.com|Y|Y|?
 |perlmonks.net|Y|Y|?
 |perlmonks.org|Y|Y|?
