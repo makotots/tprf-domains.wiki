@@ -22,7 +22,7 @@
 |perl6.biz|?|N|?
 |perl6.info|?|N|?
 |perl6.net|?|N|?
-|perl6.org|?|Y|?
+|perl6.org|?|redirect|?
 |perl6.us|?|N|?
 |perl7.io|?|N|?
 |perl7.us|?|N|?
