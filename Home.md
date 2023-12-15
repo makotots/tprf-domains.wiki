@@ -47,8 +47,8 @@
 |perlmonks.com|Y|Y|?
 |perlmonks.net|Y|Y|?
 |perlmonks.org|Y|Y|?
-|perlnews.org|?|redirect|?
-|perlsphere.net|?|redirect|?
+|perlnews.org|maybe|redirect|Dave Cross
+|perlsphere.net|maybe|redirect|Dave Cross
 |perlwiki.org|?|N|?
 |rakuconference.us|?|redirect|?
 |rakufoundation.info|?|N|?
