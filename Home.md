@@ -1,7 +1,7 @@
 |Domain|Needed?|Hosts website?|Contact|Comment|
 |------|-------|--------------|-------|-------|
 |aticpan.org|Y|Y https://st.aticpan.org|oalders
-|cpancover.com|?|Y|pjcj
+|cpancover.com|Y|Y|pjcj
 |cpantesters.com|?|?|?
 |cpantesters.net|?|?|?
 |cpantesters.org|?|?|?
