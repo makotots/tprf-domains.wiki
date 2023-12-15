@@ -2,9 +2,9 @@
 |------|-------|--------------|-------|-------|
 |aticpan.org|Y|Y https://st.aticpan.org|oalders
 |cpancover.com|Y|Y|pjcj
-|cpantesters.com|?|?|?
-|cpantesters.net|?|?|?
-|cpantesters.org|?|?|?
+|cpantesters.com|?|?|Doug Bell
+|cpantesters.net|?|?|Doug Bell
+|cpantesters.org|?|Y|Doug Bell
 |fakecpan.org|?|Y|Jarkko Hietaniemi
 |frozenperl.com|N|N|autarch
 |frozenperl.net|N|N|autarch
