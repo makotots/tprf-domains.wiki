@@ -11,7 +11,7 @@
 |frozenperl.org|N|N|autarch
 |mcpan.org|?|redirect|oalders
 |metacpan.org|Y|Y|oalders
-|p5h.org|?|Y|?
+|p5h.org|maybe|Y|Todd
 |parrotcode.org|?|Y|?
 |perl-foundation.com|?|redirect|TPRF
 |perl-foundation.info|?|redirect|TPRF
@@ -49,7 +49,7 @@
 |perlmonks.org|Y|Y|?
 |perlnews.org|maybe|redirect|Dave Cross
 |perlsphere.net|maybe|redirect|Dave Cross
-|perlwiki.org|?|N|?
+|perlwiki.org|N|N|?|Never used?
 |rakuconference.us|?|redirect|?
 |rakufoundation.info|?|N|?
 |rakufoundation.net|?|N|?
