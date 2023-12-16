@@ -37,7 +37,7 @@
 |perlconference.org|?|redirect|TPRF
 |perlconference.us|?|redirect|TPRF
 |perlconferences.us|?|redirect|TPRF
-|perldocs.org|?|redirect|DBOOK
+|perldocs.org|?|redirect|? - not DBOOK
 |perlfoundation.com|?|N|TPRF
 |perlfoundation.info|?|N|TPRF
 |perlfoundation.net|?|N|TPRF
