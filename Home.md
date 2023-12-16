@@ -9,7 +9,7 @@
 |frozenperl.com|N|N|autarch
 |frozenperl.net|N|N|autarch
 |frozenperl.org|N|N|autarch
-|mcpan.org|?|redirect|oalders
+|mcpan.org|Y|redirect|oalders
 |metacpan.org|Y|Y|oalders
 |p5h.org|maybe|Y|Todd
 |parrotcode.org|?|redirect|?
