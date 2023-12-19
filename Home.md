@@ -12,7 +12,7 @@
 |mcpan.org|Y|redirect|oalders
 |metacpan.org|Y|Y|oalders
 |p5h.org|maybe|Y|Todd
-|parrotcode.org|?|redirect|Bruce/Allison
+|parrotcode.org|maybe|redirect|Bruce/Allison
 |perl-foundation.com|?|redirect|TPRF
 |perl-foundation.info|?|redirect|TPRF
 |perl-foundation.net|?|redirect|TPFF
