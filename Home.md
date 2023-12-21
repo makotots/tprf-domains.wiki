@@ -24,8 +24,8 @@
 |perl6.net|?|N|?
 |perl6.org|?|redirect|?
 |perl6.us|?|N|?
-|perl7.io|?|N|?
-|perl7.us|?|N|?
+|perl7.io|maybe|N|?
+|perl7.us|maybe|N|?
 |perladvent.org|Y|Y|oalders
 |perlandrakufoundation.com|?|N|TPRF
 |perlandrakufoundation.info|?|N|TPRF
