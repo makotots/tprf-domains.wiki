@@ -18,7 +18,7 @@
 |perl-foundation.net|?|redirect|TPFF
 |perl-foundation.org|?|redirect|TPRF
 |perl-foundation.us|?|redirect|TPRF
-|perl.io|?|redirect|TPRF
+|perl.io|maybe|redirect|TPRF
 |perl6.biz|?|N|?
 |perl6.info|?|N|?
 |perl6.net|?|N|?
