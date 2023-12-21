@@ -5,7 +5,7 @@
 |cpantesters.com|?|?|Doug Bell
 |cpantesters.net|?|?|Doug Bell
 |cpantesters.org|Y|Y|Doug Bell
-|fakecpan.org|?|Y|Jarkko Hietaniemi / rjbs?
+|fakecpan.org|Y|Y|rjbs
 |frozenperl.com|N|N|autarch
 |frozenperl.net|N|N|autarch
 |frozenperl.org|N|N|autarch
