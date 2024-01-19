@@ -2,8 +2,8 @@
 |------|-------|--------------|-------|-------|
 |aticpan.org|Y|Y https://st.aticpan.org|oalders
 |cpancover.com|Y|Y|pjcj
-|cpantesters.com|?|?|Doug Bell
-|cpantesters.net|?|?|Doug Bell
+|cpantesters.com|maybe|N|Doug Bell
+|cpantesters.net|maybe|N|Doug Bell
 |cpantesters.org|Y|Y|Doug Bell
 |fakecpan.org|Y|Y|rjbs
 |frozenperl.com|N|N|autarch
@@ -13,11 +13,11 @@
 |metacpan.org|Y|Y|oalders
 |p5h.org|maybe|Y|Todd
 |parrotcode.org|maybe|redirect|Bruce/Allison
-|perl-foundation.com|?|redirect|TPRF
-|perl-foundation.info|?|redirect|TPRF
-|perl-foundation.net|?|redirect|TPFF
-|perl-foundation.org|?|redirect|TPRF
-|perl-foundation.us|?|redirect|TPRF
+|perl-foundation.com|N|redirect|TPRF
+|perl-foundation.info|N|redirect|TPRF
+|perl-foundation.net|N|redirect|TPFF
+|perl-foundation.org|maybe|redirect|TPRF
+|perl-foundation.us|N|redirect|TPRF
 |perl.io|maybe|redirect|TPRF
 |perl6.biz|?|N|?
 |perl6.info|?|N|?
