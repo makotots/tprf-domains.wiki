@@ -50,10 +50,10 @@
 |perlnews.org|maybe|redirect|Dave Cross
 |perlsphere.net|maybe|redirect|Dave Cross
 |perlwiki.org|N|N|?|Never used?
-|rakuconference.us|?|redirect|?
-|rakufoundation.info|?|N|?
-|rakufoundation.net|?|N|?
-|rakufoundation.us|?|N|?
+|rakuconference.us|?|redirect|TPRF
+|rakufoundation.info|?|N|TPRF
+|rakufoundation.net|?|N|TPRF
+|rakufoundation.us|?|N|TPRF
 |theperlconference.com|?|redirect|TPRF
 |theperlconference.net|?|redirect|TPRF
 |theperlconference.org|?|redirect|TPRF
