@@ -15,7 +15,7 @@
 |parrotcode.org|maybe|redirect|Bruce/Allison
 |perl-foundation.com|N|redirect|TPRF
 |perl-foundation.info|N|redirect|TPRF
-|perl-foundation.net|N|redirect|TPFF
+|perl-foundation.net|N|redirect|TPRF
 |perl-foundation.org|maybe|redirect|TPRF
 |perl-foundation.us|N|redirect|TPRF
 |perl.io|maybe|redirect|TPRF
