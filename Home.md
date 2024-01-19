@@ -58,7 +58,7 @@
 |theperlconference.net|?|redirect|TPRC
 |theperlconference.org|?|redirect|TPRC
 |theperlconference.us|?|redirect|TPRC
-|tprc.us|Y|Y|TPRF
+|tprc.us|Y|Y|TPRC
 |whitecamel.org|Y|Y|Gabor
 |yapc.biz|?|redirect|TPRC
 |yapc.info|?|redirect|TPRC
