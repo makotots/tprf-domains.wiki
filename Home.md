@@ -18,7 +18,7 @@
 |perl-foundation.net|N|redirect|TPRF
 |perl-foundation.org|maybe|redirect|TPRF
 |perl-foundation.us|N|redirect|TPRF
-|perl.io|maybe|redirect|TPRF
+|perl.io|maybe|redirect|?
 |perl6.biz|?|N|?
 |perl6.info|?|N|?
 |perl6.net|?|N|?
@@ -32,11 +32,11 @@
 |perlandrakufoundation.net|?|N|TPRF
 |perlandrakufoundation.org|?|N|TPRF
 |perlandrakufoundation.us|?|N|TPRF
-|perlconference.com|?|redirect|TPRF
-|perlconference.net|?|redirect|TPRF
-|perlconference.org|?|redirect|TPRF
-|perlconference.us|?|redirect|TPRF
-|perlconferences.us|?|redirect|TPRF
+|perlconference.com|?|redirect|TPRC
+|perlconference.net|?|redirect|TPRC
+|perlconference.org|?|redirect|TPRC
+|perlconference.us|?|redirect|TPRC
+|perlconferences.us|?|redirect|TPRC
 |perldocs.org|maybe|redirect|? - not DBOOK
 |perlfoundation.com|?|N|TPRF
 |perlfoundation.info|?|N|TPRF
@@ -50,22 +50,22 @@
 |perlnews.org|maybe|redirect|Dave Cross
 |perlsphere.net|maybe|redirect|Dave Cross
 |perlwiki.org|N|N|?|Never used?
-|rakuconference.us|?|redirect|TPRF
+|rakuconference.us|?|redirect|TPRC
 |rakufoundation.info|?|N|TPRF
 |rakufoundation.net|?|N|TPRF
 |rakufoundation.us|?|N|TPRF
-|theperlconference.com|?|redirect|TPRF
-|theperlconference.net|?|redirect|TPRF
-|theperlconference.org|?|redirect|TPRF
-|theperlconference.us|?|redirect|TPRF
+|theperlconference.com|?|redirect|TPRC
+|theperlconference.net|?|redirect|TPRC
+|theperlconference.org|?|redirect|TPRC
+|theperlconference.us|?|redirect|TPRC
 |tprc.us|Y|Y|TPRF
 |whitecamel.org|Y|Y|Gabor
-|yapc.biz|?|redirect|TPRF
-|yapc.info|?|redirect|TPRF
-|yapc.net|?|redirect|TPRF
-|yapc.org|Y|Y|TPRF
-|yapc.us|?|redirect|TPRF
-|yapc10.com|?|redirect|TPRF
-|yapc10.org|?|redirect|TPRF
-|yapcna.com|?|redirect|TPRF
-|yapcna.org|?|redirect|TPRF
+|yapc.biz|?|redirect|TPRC
+|yapc.info|?|redirect|TPRC
+|yapc.net|?|redirect|TPRC
+|yapc.org|Y|Y|TPRC
+|yapc.us|?|redirect|TPRC
+|yapc10.com|?|redirect|TPRC
+|yapc10.org|?|redirect|TPRC
+|yapcna.com|?|redirect|TPRC
+|yapcna.org|?|redirect|TPRC
